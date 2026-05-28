@@ -1,0 +1,6 @@
+{
+  "name": "Yasin Crop Care",
+  "description": "Premium agricultural e-commerce and crop care platform in Bengali. Farmers can find agricultural solutions, pesticides, fertilizers, order via cash on delivery or WhatsApp, read seasonal tips, and consult with our AI Agri Chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

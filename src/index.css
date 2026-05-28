@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;750;900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hind Siliguri", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom natural tones theme colors overriding standard tailwind presets */
+  --color-slate-50: #F7F9F6;
+  --color-slate-100: #F3F6F2;
+  
+  --color-gray-50: #FDFBF7;
+  --color-gray-100: #F3F6F2;
+  --color-gray-200: #E8EFE8;
+  --color-gray-300: #D8E2DC;
+
+  --color-green-50: #F3F6F2;
+  --color-green-100: #D8E2DC;
+  --color-green-200: #C2D5C6;
+  --color-green-500: #40916C;
+  --color-green-600: #2D6A4F;
+  --color-green-700: #1B3D2F;
+  --color-green-800: #1B3D2F;
+  --color-green-900: #132A20;
+
+  --color-emerald-50: #F3F6F2;
+  --color-emerald-100: #D8E2DC;
+  --color-emerald-200: #C2D5C6;
+  --color-emerald-550: #40916C;
+  --color-emerald-600: #2D6A4F;
+  --color-emerald-700: #1B3D2F;
+  --color-emerald-800: #1B3D2F;
+  --color-emerald-900: #132A20;
+  --color-emerald-950: #0D1D16;
+
+  --color-yellow-50: #FBF6E9;
+  --color-yellow-105: #F3ECCD;
+  --color-yellow-200: #E6D89F;
+  --color-yellow-500: #FFC107;
+  --color-yellow-600: #E0A800;
+  --color-yellow-700: #C69400;
+
+  --color-amber-50: #FDF9EE;
+  --color-amber-100: #FDF1CE;
+  --color-amber-300: #FFD54F;
+  --color-amber-400: #FFC107;
+  --color-amber-500: #FFA000;
+  --color-amber-600: #E0A800;
+  --color-amber-900: #332600;
+  --color-amber-950: #191300;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Custom transitions and scrollbar rules */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-spin-slow {
+  animation: spin 8s linear infinite;
+}
